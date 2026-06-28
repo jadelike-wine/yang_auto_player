@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Auto Play Replay Report</title>
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 20px; background: #f5f5f5; color: #333; }
+h1 { color: #1a1a1a; border-bottom: 2px solid #4CAF50; padding-bottom: 10px; }
+h2 { color: #2c3e50; margin-top: 30px; }
+.summary { background: #fff; padding: 15px; border-radius: 8px; margin: 15px 0; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+.summary table { border-collapse: collapse; }
+.summary td { padding: 4px 12px; }
+.summary td:first-child { font-weight: bold; color: #555; }
+.step-card { background: #fff; padding: 15px; margin: 12px 0; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); border-left: 4px solid #4CAF50; }
+.step-card.error { border-left-color: #f44336; }
+.step-card.warning { border-left-color: #ff9800; }
+.step-header { font-weight: bold; font-size: 1.1em; margin-bottom: 8px; }
+.step-meta { color: #666; font-size: 0.9em; margin-bottom: 8px; }
+.img-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+.img-box { text-align: center; }
+.img-box img { max-width: 420px; border: 1px solid #ddd; border-radius: 4px; }
+.img-box .label { font-size: 0.8em; color: #888; margin-top: 4px; }
+.missing { color: #999; font-style: italic; padding: 8px; background: #fafafa; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>Auto Play Replay Report</h1>
+
+<div class="summary">
+<h2>Summary</h2>
+<table>
+<tr><td>Stop reason</td><td><code>no_state_change</code></td></tr>
+<tr><td>Steps attempted</td><td>0</td></tr>
+<tr><td>Steps executed</td><td>31</td></tr>
+<tr><td>Final status</td><td>playing</td></tr>
+<tr><td>Final tray</td><td>N/A</td></tr>
+<tr><td>Vision mode</td><td>tbox-fallback</td></tr>
+<tr><td>Preset</td><td>safe</td></tr>
+<tr><td>Fallback attempts</td><td>0</td></tr>
+<tr><td>Fallback adoptions</td><td>0</td></tr>
+<tr><td>Tools used</td><td>0</td></tr>
+</table>
+</div>
+
+<h2>Step Timeline</h2>
+<div class="step-card ">
+<div class="step-header">Step 1</div>
+<div class="step-meta">
+executed=True | status=ok | kind=fork | state_changed=True
+</div>
+<div>
+before_tray: (empty)<br>
+after_tray: fork<br>
+img_pt=[166, 459] | scr_pt=[1141, 473]<br>
+val_msg=tray changed: [] -> ['fork']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194346_932.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194352_823.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194351_789.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194357_607.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 2</div>
+<div class="step-meta">
+executed=True | status=ok | kind=fork | state_changed=True
+</div>
+<div>
+before_tray: fork<br>
+after_tray: fork fork<br>
+img_pt=[340, 285] | scr_pt=[1315, 299]<br>
+val_msg=tray changed: ['fork'] -> ['fork', 'fork']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194357_921.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194403_736.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194402_713.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194408_553.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 3</div>
+<div class="step-meta">
+executed=True | status=ok | kind=fork | state_changed=True
+</div>
+<div>
+before_tray: fork fork<br>
+after_tray: N/A<br>
+img_pt=[266, 608] | scr_pt=[1241, 622]<br>
+val_msg=tray changed: ['fork', 'fork'] -> []
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194408_869.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194414_619.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194413_599.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194419_329.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 4</div>
+<div class="step-meta">
+executed=True | status=ok | kind=grass | state_changed=True
+</div>
+<div>
+before_tray: (empty)<br>
+after_tray: grass<br>
+img_pt=[117, 459] | scr_pt=[1092, 473]<br>
+val_msg=tray changed: [] -> ['grass']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194419_651.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194425_551.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194424_520.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194430_303.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 5</div>
+<div class="step-meta">
+executed=True | status=ok | kind=grass | state_changed=True
+</div>
+<div>
+before_tray: grass<br>
+after_tray: grass grass<br>
+img_pt=[241, 434] | scr_pt=[1216, 448]<br>
+val_msg=tray changed: ['grass'] -> ['grass', 'grass']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194430_616.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194436_384.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194435_366.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194441_286.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 6</div>
+<div class="step-meta">
+executed=True | status=ok | kind=grass | state_changed=True
+</div>
+<div>
+before_tray: grass grass<br>
+after_tray: N/A<br>
+img_pt=[316, 408] | scr_pt=[1291, 422]<br>
+val_msg=tray changed: ['grass', 'grass'] -> []
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194441_597.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194447_331.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194446_302.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194452_028.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 7</div>
+<div class="step-meta">
+executed=True | status=ok | kind=carrot | state_changed=True
+</div>
+<div>
+before_tray: (empty)<br>
+after_tray: carrot<br>
+img_pt=[314, 458] | scr_pt=[1289, 472]<br>
+val_msg=tray changed: [] -> ['carrot']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194452_347.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194458_129.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194457_110.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194502_897.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 8</div>
+<div class="step-meta">
+executed=True | status=ok | kind=carrot | state_changed=True
+</div>
+<div>
+before_tray: carrot<br>
+after_tray: carrot carrot<br>
+img_pt=[339, 234] | scr_pt=[1314, 248]<br>
+val_msg=tray changed: ['carrot'] -> ['carrot', 'carrot']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194503_212.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194509_028.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194508_009.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194513_761.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 9</div>
+<div class="step-meta">
+executed=True | status=ok | kind=carrot | state_changed=True
+</div>
+<div>
+before_tray: carrot carrot<br>
+after_tray: N/A<br>
+img_pt=[165, 607] | scr_pt=[1140, 621]<br>
+val_msg=tray changed: ['carrot', 'carrot'] -> []
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194514_077.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194519_793.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194518_788.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194524_573.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 10</div>
+<div class="step-meta">
+executed=True | status=ok | kind=carrot | state_changed=True
+</div>
+<div>
+before_tray: (empty)<br>
+after_tray: carrot<br>
+img_pt=[190, 234] | scr_pt=[1165, 248]<br>
+val_msg=tray changed: [] -> ['carrot']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194524_875.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194530_592.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194529_575.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194535_253.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 11</div>
+<div class="step-meta">
+executed=True | status=ok | kind=carrot | state_changed=True
+</div>
+<div>
+before_tray: carrot<br>
+after_tray: carrot carrot<br>
+img_pt=[215, 607] | scr_pt=[1190, 621]<br>
+val_msg=tray changed: ['carrot'] -> ['carrot', 'carrot']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194535_574.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194541_257.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194540_254.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194546_042.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 12</div>
+<div class="step-meta">
+executed=True | status=ok | kind=carrot | state_changed=True
+</div>
+<div>
+before_tray: carrot carrot<br>
+after_tray: N/A<br>
+img_pt=[364, 309] | scr_pt=[1339, 323]<br>
+val_msg=tray changed: ['carrot', 'carrot'] -> []
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194546_356.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194552_155.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194551_143.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194556_882.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 13</div>
+<div class="step-meta">
+executed=True | status=ok | kind=cabbage | state_changed=True
+</div>
+<div>
+before_tray: (empty)<br>
+after_tray: cabbage<br>
+img_pt=[92, 234] | scr_pt=[1067, 248]<br>
+val_msg=tray changed: [] -> ['cabbage']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194557_188.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194603_086.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194602_058.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194607_845.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 14</div>
+<div class="step-meta">
+executed=True | status=ok | kind=cabbage | state_changed=True
+</div>
+<div>
+before_tray: cabbage<br>
+after_tray: cabbage cabbage<br>
+img_pt=[191, 334] | scr_pt=[1166, 348]<br>
+val_msg=tray changed: ['cabbage'] -> ['cabbage', 'cabbage']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194608_153.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194613_853.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194612_828.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194618_573.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 15</div>
+<div class="step-meta">
+executed=True | status=ok | kind=cabbage | state_changed=True
+</div>
+<div>
+before_tray: cabbage cabbage<br>
+after_tray: N/A<br>
+img_pt=[191, 607] | scr_pt=[1166, 621]<br>
+val_msg=tray changed: ['cabbage', 'cabbage'] -> []
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194618_885.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194624_618.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194623_610.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194629_283.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 16</div>
+<div class="step-meta">
+executed=True | status=ok | kind=wool | state_changed=True
+</div>
+<div>
+before_tray: (empty)<br>
+after_tray: wool<br>
+img_pt=[119, 360] | scr_pt=[1094, 374]<br>
+val_msg=tray changed: [] -> ['wool']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194629_583.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194635_299.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194634_286.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194639_999.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 17</div>
+<div class="step-meta">
+executed=True | status=ok | kind=wool | state_changed=True
+</div>
+<div>
+before_tray: wool<br>
+after_tray: wool wool<br>
+img_pt=[169, 360] | scr_pt=[1144, 374]<br>
+val_msg=tray changed: ['wool'] -> ['wool', 'wool']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194640_316.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194646_031.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194645_026.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194650_732.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 18</div>
+<div class="step-meta">
+executed=True | status=ok | kind=wool | state_changed=True
+</div>
+<div>
+before_tray: wool wool<br>
+after_tray: N/A<br>
+img_pt=[144, 285] | scr_pt=[1119, 299]<br>
+val_msg=tray changed: ['wool', 'wool'] -> []
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194651_049.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194656_681.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194655_676.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194701_397.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 19</div>
+<div class="step-meta">
+executed=True | status=ok | kind=corn | state_changed=True
+</div>
+<div>
+before_tray: (empty)<br>
+after_tray: corn<br>
+img_pt=[116, 311] | scr_pt=[1091, 325]<br>
+val_msg=tray changed: [] -> ['corn']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194701_712.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194707_430.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194706_421.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194712_174.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 20</div>
+<div class="step-meta">
+executed=True | status=ok | kind=corn | state_changed=True
+</div>
+<div>
+before_tray: corn<br>
+after_tray: corn corn<br>
+img_pt=[390, 597] | scr_pt=[1365, 611]<br>
+val_msg=tray changed: ['corn'] -> ['corn', 'corn']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194712_480.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194718_211.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194717_204.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194722_918.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 21</div>
+<div class="step-meta">
+executed=True | status=ok | kind=corn | state_changed=True
+</div>
+<div>
+before_tray: corn corn<br>
+after_tray: N/A<br>
+img_pt=[91, 460] | scr_pt=[1066, 474]<br>
+val_msg=tray changed: ['corn', 'corn'] -> []
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194723_228.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194728_875.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194727_868.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194733_581.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 22</div>
+<div class="step-meta">
+executed=True | status=ok | kind=bucket | state_changed=True
+</div>
+<div>
+before_tray: (empty)<br>
+after_tray: bucket<br>
+img_pt=[393, 587] | scr_pt=[1368, 601]<br>
+val_msg=tray changed: [] -> ['bucket']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194733_892.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194739_560.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194738_551.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194744_214.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 23</div>
+<div class="step-meta">
+executed=True | status=ok | kind=bucket | state_changed=True
+</div>
+<div>
+before_tray: bucket<br>
+after_tray: bucket bucket<br>
+img_pt=[94, 593] | scr_pt=[1069, 607]<br>
+val_msg=tray changed: ['bucket'] -> ['bucket', 'bucket']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194744_524.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194750_222.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194749_212.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194754_901.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 24</div>
+<div class="step-meta">
+executed=True | status=ok | kind=bucket | state_changed=True
+</div>
+<div>
+before_tray: bucket bucket<br>
+after_tray: N/A<br>
+img_pt=[94, 357] | scr_pt=[1069, 371]<br>
+val_msg=tray changed: ['bucket', 'bucket'] -> []
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194755_224.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194800_938.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194759_935.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194805_648.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 25</div>
+<div class="step-meta">
+executed=True | status=ok | kind=bell | state_changed=True
+</div>
+<div>
+before_tray: (empty)<br>
+after_tray: bell<br>
+img_pt=[389, 232] | scr_pt=[1364, 246]<br>
+val_msg=tray changed: [] -> ['bell']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194805_954.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194811_654.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194810_626.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194816_264.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 26</div>
+<div class="step-meta">
+executed=True | status=ok | kind=bell | state_changed=True
+</div>
+<div>
+before_tray: bell<br>
+after_tray: bell bell<br>
+img_pt=[140, 232] | scr_pt=[1115, 246]<br>
+val_msg=tray changed: ['bell'] -> ['bell', 'bell']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194816_586.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194822_320.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194821_307.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194826_962.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 27</div>
+<div class="step-meta">
+executed=True | status=ok | kind=bell | state_changed=True
+</div>
+<div>
+before_tray: bell bell<br>
+after_tray: N/A<br>
+img_pt=[165, 406] | scr_pt=[1140, 420]<br>
+val_msg=tray changed: ['bell', 'bell'] -> []
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194827_270.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194832_934.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194831_931.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194837_623.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 28</div>
+<div class="step-meta">
+executed=True | status=ok | kind=milk | state_changed=True
+</div>
+<div>
+before_tray: (empty)<br>
+after_tray: milk<br>
+img_pt=[167, 532] | scr_pt=[1142, 546]<br>
+val_msg=tray changed: [] -> ['milk']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194837_933.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194843_585.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194842_579.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194848_226.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 29</div>
+<div class="step-meta">
+executed=True | status=ok | kind=milk | state_changed=True
+</div>
+<div>
+before_tray: milk<br>
+after_tray: milk milk<br>
+img_pt=[167, 607] | scr_pt=[1142, 621]<br>
+val_msg=tray changed: ['milk'] -> ['milk', 'milk']
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194848_532.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194854_166.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194853_155.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194858_805.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card ">
+<div class="step-header">Step 30</div>
+<div class="step-meta">
+executed=True | status=ok | kind=milk | state_changed=True
+</div>
+<div>
+before_tray: milk milk<br>
+after_tray: N/A<br>
+img_pt=[366, 408] | scr_pt=[1341, 422]<br>
+val_msg=tray changed: ['milk', 'milk'] -> []
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194859_115.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194904_746.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194903_734.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194909_373.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div><div class="step-card error">
+<div class="step-header">Step 31</div>
+<div class="step-meta">
+executed=True | status=ok | kind=unknown | state_changed=False
+</div>
+<div>
+before_tray: (empty)<br>
+after_tray: N/A<br>
+img_pt=[46, 177] | scr_pt=[1021, 191]<br>
+val_msg=no obvious state change detected
+</div>
+<div class="img-row">
+<div class="img-box">
+<img src="debug\screenshots\step_before_20260614_194909_680.png" alt="before" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: before</div>
+<div class="label">before</div>
+</div>
+<div class="img-box">
+<img src="debug\screenshots\step_after_20260614_194915_379.png" alt="after" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: after</div>
+<div class="label">after</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_20260614_194914_362.png" alt="plan debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: plan debug</div>
+<div class="label">plan debug</div>
+</div>
+<div class="img-box">
+<img src="debug\annotated\step_after_state_20260614_194920_022.png" alt="state debug" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<div class="missing" style="display:none">missing: state debug</div>
+<div class="label">state debug</div>
+</div>
+</div>
+</div>
+
+</body>
+</html>

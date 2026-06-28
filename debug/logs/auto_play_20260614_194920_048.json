@@ -1,0 +1,1665 @@
+{
+  "started_at": "2026-06-14T19:43:46.850169",
+  "ended_at": "2026-06-14T19:49:20.047305",
+  "max_steps": 300,
+  "requested_delay_seconds": 0.25,
+  "confirm_each_step": false,
+  "total_steps_attempted": 31,
+  "total_steps_executed": 31,
+  "stop_reason": "no_state_change",
+  "final_status": "playing",
+  "final_tray": [],
+  "results": [
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "fork",
+      "clicked_image_point": [
+        166,
+        459
+      ],
+      "clicked_screen_point": [
+        1141,
+        473
+      ],
+      "before_tray": [],
+      "after_tray": [
+        "fork"
+      ],
+      "before_board_tile_count": 139,
+      "after_board_tile_count": 140,
+      "before_clickable_count": 27,
+      "after_clickable_count": 26,
+      "state_changed": true,
+      "validation_message": "tray changed: [] -> ['fork']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194346_932.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194352_823.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194351_789.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194357_607.png",
+      "created_at": "2026-06-14T19:43:46.850169",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 139,
+        "opencv_clickable_count": 27,
+        "opencv_tray": [],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:43:46.956963"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "fork",
+      "clicked_image_point": [
+        340,
+        285
+      ],
+      "clicked_screen_point": [
+        1315,
+        299
+      ],
+      "before_tray": [
+        "fork"
+      ],
+      "after_tray": [
+        "fork",
+        "fork"
+      ],
+      "before_board_tile_count": 140,
+      "after_board_tile_count": 142,
+      "before_clickable_count": 26,
+      "after_clickable_count": 26,
+      "state_changed": true,
+      "validation_message": "tray changed: ['fork'] -> ['fork', 'fork']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194357_921.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194403_736.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194402_713.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194408_553.png",
+      "created_at": "2026-06-14T19:43:57.882006",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 140,
+        "opencv_clickable_count": 26,
+        "opencv_tray": [
+          "fork"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:43:57.940343"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "fork",
+      "clicked_image_point": [
+        266,
+        608
+      ],
+      "clicked_screen_point": [
+        1241,
+        622
+      ],
+      "before_tray": [
+        "fork",
+        "fork"
+      ],
+      "after_tray": [],
+      "before_board_tile_count": 142,
+      "after_board_tile_count": 141,
+      "before_clickable_count": 26,
+      "after_clickable_count": 26,
+      "state_changed": true,
+      "validation_message": "tray changed: ['fork', 'fork'] -> []",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194408_869.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194414_619.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194413_599.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194419_329.png",
+      "created_at": "2026-06-14T19:44:08.831979",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 142,
+        "opencv_clickable_count": 26,
+        "opencv_tray": [
+          "fork",
+          "fork"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:44:08.886450"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "grass",
+      "clicked_image_point": [
+        117,
+        459
+      ],
+      "clicked_screen_point": [
+        1092,
+        473
+      ],
+      "before_tray": [],
+      "after_tray": [
+        "grass"
+      ],
+      "before_board_tile_count": 141,
+      "after_board_tile_count": 140,
+      "before_clickable_count": 26,
+      "after_clickable_count": 26,
+      "state_changed": true,
+      "validation_message": "tray changed: [] -> ['grass']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194419_651.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194425_551.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194424_520.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194430_303.png",
+      "created_at": "2026-06-14T19:44:19.607577",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 141,
+        "opencv_clickable_count": 26,
+        "opencv_tray": [],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:44:19.672687"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "grass",
+      "clicked_image_point": [
+        241,
+        434
+      ],
+      "clicked_screen_point": [
+        1216,
+        448
+      ],
+      "before_tray": [
+        "grass"
+      ],
+      "after_tray": [
+        "grass",
+        "grass"
+      ],
+      "before_board_tile_count": 140,
+      "after_board_tile_count": 140,
+      "before_clickable_count": 26,
+      "after_clickable_count": 26,
+      "state_changed": true,
+      "validation_message": "tray changed: ['grass'] -> ['grass', 'grass']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194430_616.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194436_384.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194435_366.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194441_286.png",
+      "created_at": "2026-06-14T19:44:30.581129",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 140,
+        "opencv_clickable_count": 26,
+        "opencv_tray": [
+          "grass"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:44:30.637997"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "grass",
+      "clicked_image_point": [
+        316,
+        408
+      ],
+      "clicked_screen_point": [
+        1291,
+        422
+      ],
+      "before_tray": [
+        "grass",
+        "grass"
+      ],
+      "after_tray": [],
+      "before_board_tile_count": 140,
+      "after_board_tile_count": 140,
+      "before_clickable_count": 26,
+      "after_clickable_count": 25,
+      "state_changed": true,
+      "validation_message": "tray changed: ['grass', 'grass'] -> []",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194441_597.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194447_331.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194446_302.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194452_028.png",
+      "created_at": "2026-06-14T19:44:41.565458",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 140,
+        "opencv_clickable_count": 26,
+        "opencv_tray": [
+          "grass",
+          "grass"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:44:41.618005"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "carrot",
+      "clicked_image_point": [
+        314,
+        458
+      ],
+      "clicked_screen_point": [
+        1289,
+        472
+      ],
+      "before_tray": [],
+      "after_tray": [
+        "carrot"
+      ],
+      "before_board_tile_count": 140,
+      "after_board_tile_count": 138,
+      "before_clickable_count": 25,
+      "after_clickable_count": 25,
+      "state_changed": true,
+      "validation_message": "tray changed: [] -> ['carrot']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194452_347.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194458_129.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194457_110.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194502_897.png",
+      "created_at": "2026-06-14T19:44:52.306412",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 140,
+        "opencv_clickable_count": 25,
+        "opencv_tray": [],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:44:52.365834"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "carrot",
+      "clicked_image_point": [
+        339,
+        234
+      ],
+      "clicked_screen_point": [
+        1314,
+        248
+      ],
+      "before_tray": [
+        "carrot"
+      ],
+      "after_tray": [
+        "carrot",
+        "carrot"
+      ],
+      "before_board_tile_count": 138,
+      "after_board_tile_count": 135,
+      "before_clickable_count": 25,
+      "after_clickable_count": 24,
+      "state_changed": true,
+      "validation_message": "tray changed: ['carrot'] -> ['carrot', 'carrot']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194503_212.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194509_028.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194508_009.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194513_761.png",
+      "created_at": "2026-06-14T19:45:03.175057",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 138,
+        "opencv_clickable_count": 25,
+        "opencv_tray": [
+          "carrot"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:45:03.230039"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "carrot",
+      "clicked_image_point": [
+        165,
+        607
+      ],
+      "clicked_screen_point": [
+        1140,
+        621
+      ],
+      "before_tray": [
+        "carrot",
+        "carrot"
+      ],
+      "after_tray": [],
+      "before_board_tile_count": 135,
+      "after_board_tile_count": 136,
+      "before_clickable_count": 24,
+      "after_clickable_count": 24,
+      "state_changed": true,
+      "validation_message": "tray changed: ['carrot', 'carrot'] -> []",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194514_077.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194519_793.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194518_788.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194524_573.png",
+      "created_at": "2026-06-14T19:45:14.038996",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 135,
+        "opencv_clickable_count": 24,
+        "opencv_tray": [
+          "carrot",
+          "carrot"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:45:14.100708"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "carrot",
+      "clicked_image_point": [
+        190,
+        234
+      ],
+      "clicked_screen_point": [
+        1165,
+        248
+      ],
+      "before_tray": [],
+      "after_tray": [
+        "carrot"
+      ],
+      "before_board_tile_count": 136,
+      "after_board_tile_count": 134,
+      "before_clickable_count": 24,
+      "after_clickable_count": 23,
+      "state_changed": true,
+      "validation_message": "tray changed: [] -> ['carrot']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194524_875.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194530_592.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194529_575.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194535_253.png",
+      "created_at": "2026-06-14T19:45:24.847885",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 136,
+        "opencv_clickable_count": 24,
+        "opencv_tray": [],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:45:24.899173"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "carrot",
+      "clicked_image_point": [
+        215,
+        607
+      ],
+      "clicked_screen_point": [
+        1190,
+        621
+      ],
+      "before_tray": [
+        "carrot"
+      ],
+      "after_tray": [
+        "carrot",
+        "carrot"
+      ],
+      "before_board_tile_count": 134,
+      "after_board_tile_count": 135,
+      "before_clickable_count": 23,
+      "after_clickable_count": 24,
+      "state_changed": true,
+      "validation_message": "tray changed: ['carrot'] -> ['carrot', 'carrot']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194535_574.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194541_257.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194540_254.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194546_042.png",
+      "created_at": "2026-06-14T19:45:35.533549",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 134,
+        "opencv_clickable_count": 23,
+        "opencv_tray": [
+          "carrot"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:45:35.595408"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "carrot",
+      "clicked_image_point": [
+        364,
+        309
+      ],
+      "clicked_screen_point": [
+        1339,
+        323
+      ],
+      "before_tray": [
+        "carrot",
+        "carrot"
+      ],
+      "after_tray": [],
+      "before_board_tile_count": 135,
+      "after_board_tile_count": 133,
+      "before_clickable_count": 24,
+      "after_clickable_count": 24,
+      "state_changed": true,
+      "validation_message": "tray changed: ['carrot', 'carrot'] -> []",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194546_356.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194552_155.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194551_143.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194556_882.png",
+      "created_at": "2026-06-14T19:45:46.320307",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 135,
+        "opencv_clickable_count": 24,
+        "opencv_tray": [
+          "carrot",
+          "carrot"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:45:46.378335"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "cabbage",
+      "clicked_image_point": [
+        92,
+        234
+      ],
+      "clicked_screen_point": [
+        1067,
+        248
+      ],
+      "before_tray": [],
+      "after_tray": [
+        "cabbage"
+      ],
+      "before_board_tile_count": 133,
+      "after_board_tile_count": 130,
+      "before_clickable_count": 24,
+      "after_clickable_count": 23,
+      "state_changed": true,
+      "validation_message": "tray changed: [] -> ['cabbage']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194557_188.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194603_086.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194602_058.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194607_845.png",
+      "created_at": "2026-06-14T19:45:57.160787",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 133,
+        "opencv_clickable_count": 24,
+        "opencv_tray": [],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:45:57.208499"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "cabbage",
+      "clicked_image_point": [
+        191,
+        334
+      ],
+      "clicked_screen_point": [
+        1166,
+        348
+      ],
+      "before_tray": [
+        "cabbage"
+      ],
+      "after_tray": [
+        "cabbage",
+        "cabbage"
+      ],
+      "before_board_tile_count": 130,
+      "after_board_tile_count": 128,
+      "before_clickable_count": 23,
+      "after_clickable_count": 24,
+      "state_changed": true,
+      "validation_message": "tray changed: ['cabbage'] -> ['cabbage', 'cabbage']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194608_153.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194613_853.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194612_828.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194618_573.png",
+      "created_at": "2026-06-14T19:46:08.123406",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 130,
+        "opencv_clickable_count": 23,
+        "opencv_tray": [
+          "cabbage"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:46:08.174429"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "cabbage",
+      "clicked_image_point": [
+        191,
+        607
+      ],
+      "clicked_screen_point": [
+        1166,
+        621
+      ],
+      "before_tray": [
+        "cabbage",
+        "cabbage"
+      ],
+      "after_tray": [],
+      "before_board_tile_count": 128,
+      "after_board_tile_count": 128,
+      "before_clickable_count": 24,
+      "after_clickable_count": 25,
+      "state_changed": true,
+      "validation_message": "tray changed: ['cabbage', 'cabbage'] -> []",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194618_885.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194624_618.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194623_610.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194629_283.png",
+      "created_at": "2026-06-14T19:46:18.850588",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 128,
+        "opencv_clickable_count": 24,
+        "opencv_tray": [
+          "cabbage",
+          "cabbage"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:46:18.906110"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "wool",
+      "clicked_image_point": [
+        119,
+        360
+      ],
+      "clicked_screen_point": [
+        1094,
+        374
+      ],
+      "before_tray": [],
+      "after_tray": [
+        "wool"
+      ],
+      "before_board_tile_count": 128,
+      "after_board_tile_count": 124,
+      "before_clickable_count": 25,
+      "after_clickable_count": 25,
+      "state_changed": true,
+      "validation_message": "tray changed: [] -> ['wool']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194629_583.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194635_299.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194634_286.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194639_999.png",
+      "created_at": "2026-06-14T19:46:29.557344",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 128,
+        "opencv_clickable_count": 25,
+        "opencv_tray": [],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:46:29.603822"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "wool",
+      "clicked_image_point": [
+        169,
+        360
+      ],
+      "clicked_screen_point": [
+        1144,
+        374
+      ],
+      "before_tray": [
+        "wool"
+      ],
+      "after_tray": [
+        "wool",
+        "wool"
+      ],
+      "before_board_tile_count": 124,
+      "after_board_tile_count": 123,
+      "before_clickable_count": 25,
+      "after_clickable_count": 25,
+      "state_changed": true,
+      "validation_message": "tray changed: ['wool'] -> ['wool', 'wool']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194640_316.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194646_031.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194645_026.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194650_732.png",
+      "created_at": "2026-06-14T19:46:40.276397",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 124,
+        "opencv_clickable_count": 25,
+        "opencv_tray": [
+          "wool"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:46:40.333519"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "wool",
+      "clicked_image_point": [
+        144,
+        285
+      ],
+      "clicked_screen_point": [
+        1119,
+        299
+      ],
+      "before_tray": [
+        "wool",
+        "wool"
+      ],
+      "after_tray": [],
+      "before_board_tile_count": 123,
+      "after_board_tile_count": 122,
+      "before_clickable_count": 25,
+      "after_clickable_count": 25,
+      "state_changed": true,
+      "validation_message": "tray changed: ['wool', 'wool'] -> []",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194651_049.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194656_681.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194655_676.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194701_397.png",
+      "created_at": "2026-06-14T19:46:51.011008",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 123,
+        "opencv_clickable_count": 25,
+        "opencv_tray": [
+          "wool",
+          "wool"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:46:51.068456"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "corn",
+      "clicked_image_point": [
+        116,
+        311
+      ],
+      "clicked_screen_point": [
+        1091,
+        325
+      ],
+      "before_tray": [],
+      "after_tray": [
+        "corn"
+      ],
+      "before_board_tile_count": 122,
+      "after_board_tile_count": 124,
+      "before_clickable_count": 25,
+      "after_clickable_count": 24,
+      "state_changed": true,
+      "validation_message": "tray changed: [] -> ['corn']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194701_712.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194707_430.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194706_421.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194712_174.png",
+      "created_at": "2026-06-14T19:47:01.675970",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 122,
+        "opencv_clickable_count": 25,
+        "opencv_tray": [],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:47:01.733798"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "corn",
+      "clicked_image_point": [
+        390,
+        597
+      ],
+      "clicked_screen_point": [
+        1365,
+        611
+      ],
+      "before_tray": [
+        "corn"
+      ],
+      "after_tray": [
+        "corn",
+        "corn"
+      ],
+      "before_board_tile_count": 124,
+      "after_board_tile_count": 124,
+      "before_clickable_count": 24,
+      "after_clickable_count": 24,
+      "state_changed": true,
+      "validation_message": "tray changed: ['corn'] -> ['corn', 'corn']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194712_480.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194718_211.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194717_204.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194722_918.png",
+      "created_at": "2026-06-14T19:47:12.450619",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 124,
+        "opencv_clickable_count": 24,
+        "opencv_tray": [
+          "corn"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:47:12.500318"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "corn",
+      "clicked_image_point": [
+        91,
+        460
+      ],
+      "clicked_screen_point": [
+        1066,
+        474
+      ],
+      "before_tray": [
+        "corn",
+        "corn"
+      ],
+      "after_tray": [],
+      "before_board_tile_count": 124,
+      "after_board_tile_count": 123,
+      "before_clickable_count": 24,
+      "after_clickable_count": 23,
+      "state_changed": true,
+      "validation_message": "tray changed: ['corn', 'corn'] -> []",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194723_228.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194728_875.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194727_868.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194733_581.png",
+      "created_at": "2026-06-14T19:47:23.193373",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 124,
+        "opencv_clickable_count": 24,
+        "opencv_tray": [
+          "corn",
+          "corn"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:47:23.249856"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "bucket",
+      "clicked_image_point": [
+        393,
+        587
+      ],
+      "clicked_screen_point": [
+        1368,
+        601
+      ],
+      "before_tray": [],
+      "after_tray": [
+        "bucket"
+      ],
+      "before_board_tile_count": 123,
+      "after_board_tile_count": 126,
+      "before_clickable_count": 23,
+      "after_clickable_count": 23,
+      "state_changed": true,
+      "validation_message": "tray changed: [] -> ['bucket']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194733_892.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194739_560.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194738_551.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194744_214.png",
+      "created_at": "2026-06-14T19:47:33.857402",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 123,
+        "opencv_clickable_count": 23,
+        "opencv_tray": [],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:47:33.912813"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "bucket",
+      "clicked_image_point": [
+        94,
+        593
+      ],
+      "clicked_screen_point": [
+        1069,
+        607
+      ],
+      "before_tray": [
+        "bucket"
+      ],
+      "after_tray": [
+        "bucket",
+        "bucket"
+      ],
+      "before_board_tile_count": 126,
+      "after_board_tile_count": 128,
+      "before_clickable_count": 23,
+      "after_clickable_count": 23,
+      "state_changed": true,
+      "validation_message": "tray changed: ['bucket'] -> ['bucket', 'bucket']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194744_524.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194750_222.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194749_212.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194754_901.png",
+      "created_at": "2026-06-14T19:47:44.487824",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 126,
+        "opencv_clickable_count": 23,
+        "opencv_tray": [
+          "bucket"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:47:44.545861"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "bucket",
+      "clicked_image_point": [
+        94,
+        357
+      ],
+      "clicked_screen_point": [
+        1069,
+        371
+      ],
+      "before_tray": [
+        "bucket",
+        "bucket"
+      ],
+      "after_tray": [],
+      "before_board_tile_count": 128,
+      "after_board_tile_count": 128,
+      "before_clickable_count": 23,
+      "after_clickable_count": 22,
+      "state_changed": true,
+      "validation_message": "tray changed: ['bucket', 'bucket'] -> []",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194755_224.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194800_938.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194759_935.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194805_648.png",
+      "created_at": "2026-06-14T19:47:55.180173",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 128,
+        "opencv_clickable_count": 23,
+        "opencv_tray": [
+          "bucket",
+          "bucket"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:47:55.240694"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "bell",
+      "clicked_image_point": [
+        389,
+        232
+      ],
+      "clicked_screen_point": [
+        1364,
+        246
+      ],
+      "before_tray": [],
+      "after_tray": [
+        "bell"
+      ],
+      "before_board_tile_count": 128,
+      "after_board_tile_count": 128,
+      "before_clickable_count": 22,
+      "after_clickable_count": 21,
+      "state_changed": true,
+      "validation_message": "tray changed: [] -> ['bell']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194805_954.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194811_654.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194810_626.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194816_264.png",
+      "created_at": "2026-06-14T19:48:05.924899",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 128,
+        "opencv_clickable_count": 22,
+        "opencv_tray": [],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:48:05.974392"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "bell",
+      "clicked_image_point": [
+        140,
+        232
+      ],
+      "clicked_screen_point": [
+        1115,
+        246
+      ],
+      "before_tray": [
+        "bell"
+      ],
+      "after_tray": [
+        "bell",
+        "bell"
+      ],
+      "before_board_tile_count": 128,
+      "after_board_tile_count": 124,
+      "before_clickable_count": 21,
+      "after_clickable_count": 24,
+      "state_changed": true,
+      "validation_message": "tray changed: ['bell'] -> ['bell', 'bell']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194816_586.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194822_320.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194821_307.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194826_962.png",
+      "created_at": "2026-06-14T19:48:16.543307",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 128,
+        "opencv_clickable_count": 21,
+        "opencv_tray": [
+          "bell"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:48:16.607842"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "bell",
+      "clicked_image_point": [
+        165,
+        406
+      ],
+      "clicked_screen_point": [
+        1140,
+        420
+      ],
+      "before_tray": [
+        "bell",
+        "bell"
+      ],
+      "after_tray": [],
+      "before_board_tile_count": 124,
+      "after_board_tile_count": 122,
+      "before_clickable_count": 24,
+      "after_clickable_count": 23,
+      "state_changed": true,
+      "validation_message": "tray changed: ['bell', 'bell'] -> []",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194827_270.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194832_934.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194831_931.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194837_623.png",
+      "created_at": "2026-06-14T19:48:27.236681",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 124,
+        "opencv_clickable_count": 24,
+        "opencv_tray": [
+          "bell",
+          "bell"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:48:27.291253"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "milk",
+      "clicked_image_point": [
+        167,
+        532
+      ],
+      "clicked_screen_point": [
+        1142,
+        546
+      ],
+      "before_tray": [],
+      "after_tray": [
+        "milk"
+      ],
+      "before_board_tile_count": 122,
+      "after_board_tile_count": 121,
+      "before_clickable_count": 23,
+      "after_clickable_count": 22,
+      "state_changed": true,
+      "validation_message": "tray changed: [] -> ['milk']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194837_933.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194843_585.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194842_579.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194848_226.png",
+      "created_at": "2026-06-14T19:48:37.897909",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 122,
+        "opencv_clickable_count": 23,
+        "opencv_tray": [],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:48:37.954472"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "milk",
+      "clicked_image_point": [
+        167,
+        607
+      ],
+      "clicked_screen_point": [
+        1142,
+        621
+      ],
+      "before_tray": [
+        "milk"
+      ],
+      "after_tray": [
+        "milk",
+        "milk"
+      ],
+      "before_board_tile_count": 121,
+      "after_board_tile_count": 119,
+      "before_clickable_count": 22,
+      "after_clickable_count": 22,
+      "state_changed": true,
+      "validation_message": "tray changed: ['milk'] -> ['milk', 'milk']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194848_532.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194854_166.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194853_155.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194858_805.png",
+      "created_at": "2026-06-14T19:48:48.503071",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 121,
+        "opencv_clickable_count": 22,
+        "opencv_tray": [
+          "milk"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:48:48.549722"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "milk",
+      "clicked_image_point": [
+        366,
+        408
+      ],
+      "clicked_screen_point": [
+        1341,
+        422
+      ],
+      "before_tray": [
+        "milk",
+        "milk"
+      ],
+      "after_tray": [],
+      "before_board_tile_count": 119,
+      "after_board_tile_count": 120,
+      "before_clickable_count": 22,
+      "after_clickable_count": 21,
+      "state_changed": true,
+      "validation_message": "tray changed: ['milk', 'milk'] -> []",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194859_115.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194904_746.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194903_734.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194909_373.png",
+      "created_at": "2026-06-14T19:48:59.083798",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 119,
+        "opencv_clickable_count": 22,
+        "opencv_tray": [
+          "milk",
+          "milk"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:48:59.137017"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "unknown",
+      "clicked_image_point": [
+        46,
+        177
+      ],
+      "clicked_screen_point": [
+        1021,
+        191
+      ],
+      "before_tray": [],
+      "after_tray": [],
+      "before_board_tile_count": 120,
+      "after_board_tile_count": 120,
+      "before_clickable_count": 21,
+      "after_clickable_count": 21,
+      "state_changed": false,
+      "validation_message": "no obvious state change detected",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_194909_680.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_194915_379.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_194914_362.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_194920_022.png",
+      "created_at": "2026-06-14T19:49:09.647621",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 120,
+        "opencv_clickable_count": 21,
+        "opencv_tray": [],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:49:09.700664"
+      }
+    }
+  ],
+  "summary_path": null,
+  "total_tools_attempted": 0,
+  "total_tools_executed": 0,
+  "tool_usage_counts": {
+    "undo": 0,
+    "shuffle": 0,
+    "remove": 0
+  },
+  "vision_mode": "tbox-fallback",
+  "fallback_attempts": 0,
+  "fallback_adoptions": 0,
+  "preset_name": "safe",
+  "replay_report_path": null
+}

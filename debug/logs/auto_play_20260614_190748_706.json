@@ -1,0 +1,479 @@
+{
+  "started_at": "2026-06-14T19:04:47.042252",
+  "ended_at": "2026-06-14T19:07:48.705307",
+  "max_steps": 300,
+  "requested_delay_seconds": 0.25,
+  "confirm_each_step": false,
+  "total_steps_attempted": 8,
+  "total_steps_executed": 7,
+  "stop_reason": "no_recommendation",
+  "final_status": "playing",
+  "final_tray": [
+    "corn",
+    "corn"
+  ],
+  "results": [
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "grass",
+      "clicked_image_point": [
+        192,
+        464
+      ],
+      "clicked_screen_point": [
+        1167,
+        478
+      ],
+      "before_tray": [
+        "corn"
+      ],
+      "after_tray": [
+        "corn",
+        "grass"
+      ],
+      "before_board_tile_count": 7,
+      "after_board_tile_count": 7,
+      "before_clickable_count": 7,
+      "after_clickable_count": 7,
+      "state_changed": true,
+      "validation_message": "tray changed: ['corn'] -> ['corn', 'grass']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_190447_119.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_190449_216.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_190448_191.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_190450_230.png",
+      "created_at": "2026-06-14T19:04:47.043277",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 7,
+        "opencv_clickable_count": 7,
+        "opencv_tray": [
+          "corn"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:04:47.142624"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "grass",
+      "clicked_image_point": [
+        192,
+        458
+      ],
+      "clicked_screen_point": [
+        1167,
+        472
+      ],
+      "before_tray": [
+        "corn",
+        "grass"
+      ],
+      "after_tray": [
+        "corn",
+        "grass",
+        "grass"
+      ],
+      "before_board_tile_count": 7,
+      "after_board_tile_count": 6,
+      "before_clickable_count": 7,
+      "after_clickable_count": 6,
+      "state_changed": true,
+      "validation_message": "tray changed: ['corn', 'grass'] -> ['corn', 'grass', 'grass']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_190450_532.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_190452_563.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_190451_548.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_190453_566.png",
+      "created_at": "2026-06-14T19:04:50.502390",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 7,
+        "opencv_clickable_count": 7,
+        "opencv_tray": [
+          "corn",
+          "grass"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:04:50.550406"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "grass",
+      "clicked_image_point": [
+        142,
+        308
+      ],
+      "clicked_screen_point": [
+        1117,
+        322
+      ],
+      "before_tray": [
+        "corn",
+        "grass",
+        "grass"
+      ],
+      "after_tray": [
+        "corn"
+      ],
+      "before_board_tile_count": 6,
+      "after_board_tile_count": 5,
+      "before_clickable_count": 6,
+      "after_clickable_count": 5,
+      "state_changed": true,
+      "validation_message": "tray changed: ['corn', 'grass', 'grass'] -> ['corn']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_190453_864.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_190455_881.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_190454_881.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_190456_890.png",
+      "created_at": "2026-06-14T19:04:53.834756",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 6,
+        "opencv_clickable_count": 6,
+        "opencv_tray": [
+          "corn",
+          "grass",
+          "grass"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:04:53.883145"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "grass",
+      "clicked_image_point": [
+        291,
+        463
+      ],
+      "clicked_screen_point": [
+        1266,
+        477
+      ],
+      "before_tray": [
+        "corn"
+      ],
+      "after_tray": [
+        "corn",
+        "grass"
+      ],
+      "before_board_tile_count": 5,
+      "after_board_tile_count": 5,
+      "before_clickable_count": 5,
+      "after_clickable_count": 5,
+      "state_changed": true,
+      "validation_message": "tray changed: ['corn'] -> ['corn', 'grass']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_190457_196.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_190459_229.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_190458_208.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_190500_260.png",
+      "created_at": "2026-06-14T19:04:57.161409",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 5,
+        "opencv_clickable_count": 5,
+        "opencv_tray": [
+          "corn"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:04:57.211195"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "grass",
+      "clicked_image_point": [
+        242,
+        458
+      ],
+      "clicked_screen_point": [
+        1217,
+        472
+      ],
+      "before_tray": [
+        "corn",
+        "grass"
+      ],
+      "after_tray": [
+        "corn",
+        "grass",
+        "grass"
+      ],
+      "before_board_tile_count": 5,
+      "after_board_tile_count": 4,
+      "before_clickable_count": 5,
+      "after_clickable_count": 4,
+      "state_changed": true,
+      "validation_message": "tray changed: ['corn', 'grass'] -> ['corn', 'grass', 'grass']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_190500_562.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_190502_596.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_190501_574.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_190503_659.png",
+      "created_at": "2026-06-14T19:05:00.526742",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 5,
+        "opencv_clickable_count": 5,
+        "opencv_tray": [
+          "corn",
+          "grass"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:05:00.580022"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "grass",
+      "clicked_image_point": [
+        291,
+        307
+      ],
+      "clicked_screen_point": [
+        1266,
+        321
+      ],
+      "before_tray": [
+        "corn",
+        "grass",
+        "grass"
+      ],
+      "after_tray": [
+        "corn"
+      ],
+      "before_board_tile_count": 4,
+      "after_board_tile_count": 3,
+      "before_clickable_count": 4,
+      "after_clickable_count": 3,
+      "state_changed": true,
+      "validation_message": "tray changed: ['corn', 'grass', 'grass'] -> ['corn']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_190503_962.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_190505_963.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_190504_956.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_190506_970.png",
+      "created_at": "2026-06-14T19:05:03.926002",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": false,
+        "fallback_reason": null,
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 4,
+        "opencv_clickable_count": 4,
+        "opencv_tray": [
+          "corn",
+          "grass",
+          "grass"
+        ],
+        "tbox_status": null,
+        "tbox_clickable_count": null,
+        "tbox_tray": null,
+        "notes": [],
+        "report_path": null,
+        "created_at": "2026-06-14T19:05:03.976483"
+      }
+    },
+    {
+      "executed": true,
+      "confirmed": true,
+      "before_state_status": "playing",
+      "after_state_status": "playing",
+      "recommendation_status": "ok",
+      "clicked_tile_kind": "corn",
+      "clicked_image_point": [
+        290,
+        361
+      ],
+      "clicked_screen_point": [
+        1265,
+        375
+      ],
+      "before_tray": [
+        "corn"
+      ],
+      "after_tray": [
+        "corn",
+        "corn"
+      ],
+      "before_board_tile_count": 3,
+      "after_board_tile_count": 2,
+      "before_clickable_count": 3,
+      "after_clickable_count": 2,
+      "state_changed": true,
+      "validation_message": "tray changed: ['corn'] -> ['corn', 'corn']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_190507_280.png",
+      "after_screenshot_path": "debug\\screenshots\\step_after_20260614_190557_576.png",
+      "plan_debug_path": "debug\\annotated\\step_20260614_190556_507.png",
+      "after_state_debug_path": "debug\\annotated\\step_after_state_20260614_190701_470.png",
+      "created_at": "2026-06-14T19:05:07.239224",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": true,
+        "fallback_reason": "planner status=no_safe_move",
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 3,
+        "opencv_clickable_count": 3,
+        "opencv_tray": [
+          "corn"
+        ],
+        "tbox_status": "parse_error",
+        "tbox_clickable_count": 0,
+        "tbox_tray": [],
+        "notes": [
+          "TBox status=parse_error, error=JSON parse failed: Expecting value: line 1 column 1 (char 0)"
+        ],
+        "report_path": null,
+        "created_at": "2026-06-14T19:05:07.296611"
+      }
+    },
+    {
+      "executed": false,
+      "confirmed": false,
+      "before_state_status": "playing",
+      "after_state_status": null,
+      "recommendation_status": "no_safe_move",
+      "clicked_tile_kind": null,
+      "clicked_image_point": null,
+      "clicked_screen_point": null,
+      "before_tray": [
+        "corn",
+        "corn"
+      ],
+      "after_tray": null,
+      "before_board_tile_count": 2,
+      "after_board_tile_count": null,
+      "before_clickable_count": 2,
+      "after_clickable_count": null,
+      "state_changed": null,
+      "validation_message": "Planner 无推荐: status=no_safe_move, reasons=['beam search found no valid path']",
+      "before_screenshot_path": "debug\\screenshots\\step_before_20260614_190701_788.png",
+      "after_screenshot_path": null,
+      "plan_debug_path": "debug\\annotated\\step_20260614_190748_686.png",
+      "after_state_debug_path": null,
+      "created_at": "2026-06-14T19:07:01.742368",
+      "tool_usage": null,
+      "vision_mode": "tbox-fallback",
+      "vision_fallback": {
+        "vision_mode": "tbox-fallback",
+        "used_fallback": false,
+        "fallback_attempted": true,
+        "fallback_reason": "opencv board_tiles=2 < 3; planner status=no_safe_move",
+        "adopted_fallback": false,
+        "opencv_status": "playing",
+        "opencv_board_tile_count": 2,
+        "opencv_clickable_count": 2,
+        "opencv_tray": [
+          "corn",
+          "corn"
+        ],
+        "tbox_status": "parse_error",
+        "tbox_clickable_count": 0,
+        "tbox_tray": [],
+        "notes": [
+          "TBox status=parse_error, error=JSON parse failed: Expecting value: line 1 column 1 (char 0)"
+        ],
+        "report_path": null,
+        "created_at": "2026-06-14T19:07:01.802866"
+      }
+    }
+  ],
+  "summary_path": null,
+  "total_tools_attempted": 0,
+  "total_tools_executed": 0,
+  "tool_usage_counts": {
+    "undo": 0,
+    "shuffle": 0,
+    "remove": 0
+  },
+  "vision_mode": "tbox-fallback",
+  "fallback_attempts": 2,
+  "fallback_adoptions": 0,
+  "preset_name": "safe",
+  "replay_report_path": null
+}

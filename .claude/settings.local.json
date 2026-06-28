@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "Bash(dir C:\\\\Users\\\\silver\\\\Documents\\\\vscode\\\\yanglegeyang\\\\yang_auto_player\\\\doc *)",
+      "Bash(del *)"
+    ]
+  }
+}
